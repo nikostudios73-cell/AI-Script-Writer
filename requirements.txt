@@ -1,0 +1,6 @@
+anthropic
+yt-dlp
+instaloader
+faster-whisper
+python-dotenv
+rich
